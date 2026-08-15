@@ -1,0 +1,7 @@
+# HLA alleles - OptiType format or one allele per line
+HLA-A*02:01
+HLA-A*24:02
+HLA-B*07:02
+HLA-B*35:01
+HLA-C*07:01
+HLA-C*04:01
